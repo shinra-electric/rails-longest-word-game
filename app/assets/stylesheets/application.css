@@ -13,3 +13,12 @@
  *= require_tree .
  *= require_self
  */
+
+
+ .card-body {
+    background-color: rgb(80, 150, 210);
+}
+
+/* .card {
+    color: white;
+} */

@@ -1,0 +1,15 @@
+<h1>Result<h1>
+
+<div class="d-inline-flex p-2">
+    <% @array.each do |letter|  %>
+        <div class="card">
+            <div class="card-body">
+                <p><%= letter  %></p> 
+            </div>
+        </div>
+    <% end %>
+</div>
+
+<h4><%= @result %></h4>
+
+<h4><%= link_to "Play Again", new_path, class: "btn btn-primary" %></h4>
